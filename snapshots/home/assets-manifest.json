@@ -1,0 +1,420 @@
+{
+  "count_unique": 83,
+  "assets": [
+    {
+      "file": "png-001-06498f5be1d8.png",
+      "mime_ext": "png",
+      "bytes": 2107
+    },
+    {
+      "file": "svg-001-d56569272d8a.svg",
+      "mime_ext": "svg",
+      "bytes": 16625
+    },
+    {
+      "file": "svg-002-8a2f2369b3b0.svg",
+      "mime_ext": "svg",
+      "bytes": 14735
+    },
+    {
+      "file": "webp-001-c169f8078ddd.webp",
+      "mime_ext": "webp",
+      "bytes": 43000
+    },
+    {
+      "file": "svg-003-7f2a47e95522.svg",
+      "mime_ext": "svg",
+      "bytes": 7183
+    },
+    {
+      "file": "svg-004-5ce1e6b3e1c8.svg",
+      "mime_ext": "svg",
+      "bytes": 4905
+    },
+    {
+      "file": "png-002-f3b8abc7cbce.png",
+      "mime_ext": "png",
+      "bytes": 102431
+    },
+    {
+      "file": "svg-005-0342da2708af.svg",
+      "mime_ext": "svg",
+      "bytes": 278
+    },
+    {
+      "file": "svg-006-7c56f7a3a34b.svg",
+      "mime_ext": "svg",
+      "bytes": 4781
+    },
+    {
+      "file": "svg-007-8d3292bcb7a3.svg",
+      "mime_ext": "svg",
+      "bytes": 177
+    },
+    {
+      "file": "svg-008-78cfe8bd51cb.svg",
+      "mime_ext": "svg",
+      "bytes": 318
+    },
+    {
+      "file": "svg-009-2541730d1d85.svg",
+      "mime_ext": "svg",
+      "bytes": 2512760
+    },
+    {
+      "file": "svg-010-080e589dc18e.svg",
+      "mime_ext": "svg",
+      "bytes": 133
+    },
+    {
+      "file": "svg-011-ef7b277b5c45.svg",
+      "mime_ext": "svg",
+      "bytes": 133
+    },
+    {
+      "file": "svg-012-5b6b208e48a6.svg",
+      "mime_ext": "svg",
+      "bytes": 132
+    },
+    {
+      "file": "svg-013-e86e79b3340c.svg",
+      "mime_ext": "svg",
+      "bytes": 7430
+    },
+    {
+      "file": "svg-014-841be0db6db1.svg",
+      "mime_ext": "svg",
+      "bytes": 323
+    },
+    {
+      "file": "svg-015-9bd1cf939ef9.svg",
+      "mime_ext": "svg",
+      "bytes": 299
+    },
+    {
+      "file": "svg-016-aeecc011f959.svg",
+      "mime_ext": "svg",
+      "bytes": 264
+    },
+    {
+      "file": "svg-017-007df9918df5.svg",
+      "mime_ext": "svg",
+      "bytes": 258
+    },
+    {
+      "file": "svg-018-e6924ebd2a70.svg",
+      "mime_ext": "svg",
+      "bytes": 475
+    },
+    {
+      "file": "svg-019-feb2fff6ec6a.svg",
+      "mime_ext": "svg",
+      "bytes": 472
+    },
+    {
+      "file": "svg-020-fa11d60e8224.svg",
+      "mime_ext": "svg",
+      "bytes": 1127
+    },
+    {
+      "file": "svg-021-5e5a269bbe65.svg",
+      "mime_ext": "svg",
+      "bytes": 1771
+    },
+    {
+      "file": "svg-022-36a3c85ced1b.svg",
+      "mime_ext": "svg",
+      "bytes": 322
+    },
+    {
+      "file": "svg-023-c6116f5a05ad.svg",
+      "mime_ext": "svg",
+      "bytes": 2442
+    },
+    {
+      "file": "svg-024-e8820843207e.svg",
+      "mime_ext": "svg",
+      "bytes": 133
+    },
+    {
+      "file": "svg-025-d4883d8e5dde.svg",
+      "mime_ext": "svg",
+      "bytes": 316
+    },
+    {
+      "file": "svg-026-42ea2691db7f.svg",
+      "mime_ext": "svg",
+      "bytes": 495
+    },
+    {
+      "file": "svg-027-6ac7b1029359.svg",
+      "mime_ext": "svg",
+      "bytes": 3619
+    },
+    {
+      "file": "svg-028-01f9769d718a.svg",
+      "mime_ext": "svg",
+      "bytes": 631
+    },
+    {
+      "file": "svg-029-a2971576ef0c.svg",
+      "mime_ext": "svg",
+      "bytes": 183
+    },
+    {
+      "file": "svg-030-e168b6cafdd1.svg",
+      "mime_ext": "svg",
+      "bytes": 183
+    },
+    {
+      "file": "svg-031-b6215f5a3614.svg",
+      "mime_ext": "svg",
+      "bytes": 425
+    },
+    {
+      "file": "svg-032-f247525670fc.svg",
+      "mime_ext": "svg",
+      "bytes": 425
+    },
+    {
+      "file": "svg-033-911094ea8a33.svg",
+      "mime_ext": "svg",
+      "bytes": 625
+    },
+    {
+      "file": "svg-034-85319063eb35.svg",
+      "mime_ext": "svg",
+      "bytes": 625
+    },
+    {
+      "file": "svg-035-cfff4d15409e.svg",
+      "mime_ext": "svg",
+      "bytes": 245
+    },
+    {
+      "file": "svg-036-f2c4a6df13db.svg",
+      "mime_ext": "svg",
+      "bytes": 262
+    },
+    {
+      "file": "svg-037-9caec4f97559.svg",
+      "mime_ext": "svg",
+      "bytes": 263
+    },
+    {
+      "file": "svg-038-10fcab299d22.svg",
+      "mime_ext": "svg",
+      "bytes": 264
+    },
+    {
+      "file": "svg-039-47e6e32af83f.svg",
+      "mime_ext": "svg",
+      "bytes": 264
+    },
+    {
+      "file": "svg-040-1fb6b5c12f97.svg",
+      "mime_ext": "svg",
+      "bytes": 315
+    },
+    {
+      "file": "svg-041-990a16c3cbc7.svg",
+      "mime_ext": "svg",
+      "bytes": 315
+    },
+    {
+      "file": "svg-042-eaacbff6f15e.svg",
+      "mime_ext": "svg",
+      "bytes": 257
+    },
+    {
+      "file": "svg-043-a1dd0d0e0b83.svg",
+      "mime_ext": "svg",
+      "bytes": 257
+    },
+    {
+      "file": "woff2-001-a111a8339cbb.woff2",
+      "mime_ext": "woff2",
+      "bytes": 14268
+    },
+    {
+      "file": "woff2-002-95586e8e45b7.woff2",
+      "mime_ext": "woff2",
+      "bytes": 14316
+    },
+    {
+      "file": "woff2-003-4492700c0c69.woff2",
+      "mime_ext": "woff2",
+      "bytes": 14656
+    },
+    {
+      "file": "svg-044-10508e89c187.svg",
+      "mime_ext": "svg",
+      "bytes": 6316
+    },
+    {
+      "file": "svg-045-137b36623f4e.svg",
+      "mime_ext": "svg",
+      "bytes": 215
+    },
+    {
+      "file": "svg-046-26f5fd139086.svg",
+      "mime_ext": "svg",
+      "bytes": 218
+    },
+    {
+      "file": "png-003-a87d96c954d7.png",
+      "mime_ext": "png",
+      "bytes": 4871
+    },
+    {
+      "file": "jpg-001-c9b4b08277c2.jpg",
+      "mime_ext": "jpg",
+      "bytes": 307904
+    },
+    {
+      "file": "webp-002-98f2f988169a.webp",
+      "mime_ext": "webp",
+      "bytes": 2888
+    },
+    {
+      "file": "webp-003-718f333da5f3.webp",
+      "mime_ext": "webp",
+      "bytes": 4520
+    },
+    {
+      "file": "webp-004-969ee9a95a6b.webp",
+      "mime_ext": "webp",
+      "bytes": 8254
+    },
+    {
+      "file": "webp-005-e77f84bdd2a7.webp",
+      "mime_ext": "webp",
+      "bytes": 9806
+    },
+    {
+      "file": "webp-006-a69a123c63df.webp",
+      "mime_ext": "webp",
+      "bytes": 3926
+    },
+    {
+      "file": "svg-047-dcde9a008ba2.svg",
+      "mime_ext": "svg",
+      "bytes": 95
+    },
+    {
+      "file": "webp-007-68114c050618.webp",
+      "mime_ext": "webp",
+      "bytes": 31336
+    },
+    {
+      "file": "webp-008-0df63731e07a.webp",
+      "mime_ext": "webp",
+      "bytes": 11454
+    },
+    {
+      "file": "webp-009-9fc8facac92f.webp",
+      "mime_ext": "webp",
+      "bytes": 10642
+    },
+    {
+      "file": "webp-010-c230a544946f.webp",
+      "mime_ext": "webp",
+      "bytes": 24220
+    },
+    {
+      "file": "webp-011-aed0207df2c1.webp",
+      "mime_ext": "webp",
+      "bytes": 48052
+    },
+    {
+      "file": "webp-012-6f98c239b96d.webp",
+      "mime_ext": "webp",
+      "bytes": 31276
+    },
+    {
+      "file": "webp-013-1e53b8624703.webp",
+      "mime_ext": "webp",
+      "bytes": 7820
+    },
+    {
+      "file": "webp-014-8950f05c3cdb.webp",
+      "mime_ext": "webp",
+      "bytes": 11810
+    },
+    {
+      "file": "webp-015-02d411f1d37c.webp",
+      "mime_ext": "webp",
+      "bytes": 19246
+    },
+    {
+      "file": "webp-016-8acdee764757.webp",
+      "mime_ext": "webp",
+      "bytes": 13204
+    },
+    {
+      "file": "webp-017-f3f112c289c8.webp",
+      "mime_ext": "webp",
+      "bytes": 17082
+    },
+    {
+      "file": "webp-018-39c4cc9f656f.webp",
+      "mime_ext": "webp",
+      "bytes": 1618
+    },
+    {
+      "file": "webp-019-482196c5a1fc.webp",
+      "mime_ext": "webp",
+      "bytes": 2810
+    },
+    {
+      "file": "webp-020-7114de5074e5.webp",
+      "mime_ext": "webp",
+      "bytes": 742
+    },
+    {
+      "file": "webp-021-8eb7bc639586.webp",
+      "mime_ext": "webp",
+      "bytes": 3176
+    },
+    {
+      "file": "webp-022-3be1951d7e91.webp",
+      "mime_ext": "webp",
+      "bytes": 2130
+    },
+    {
+      "file": "webp-023-a4fdf11a2378.webp",
+      "mime_ext": "webp",
+      "bytes": 2308
+    },
+    {
+      "file": "webp-024-7ebbdbc0dda7.webp",
+      "mime_ext": "webp",
+      "bytes": 1316
+    },
+    {
+      "file": "webp-025-48a84b949c1b.webp",
+      "mime_ext": "webp",
+      "bytes": 1274
+    },
+    {
+      "file": "webp-026-96fc88a5f2e8.webp",
+      "mime_ext": "webp",
+      "bytes": 1020
+    },
+    {
+      "file": "webp-027-c48b34dc1d92.webp",
+      "mime_ext": "webp",
+      "bytes": 1105556
+    },
+    {
+      "file": "svg-048-d026d6b369e1.svg",
+      "mime_ext": "svg",
+      "bytes": 82611
+    },
+    {
+      "file": "svg-049-e18d1c31dcb7.svg",
+      "mime_ext": "svg",
+      "bytes": 14905
+    }
+  ]
+}
